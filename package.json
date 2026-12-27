@@ -1,0 +1,19 @@
+{
+  "name": "ojulowo",
+  "version": "1.0.0",
+  "description": "A studio brand that stamps what it has tested",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@fontsource/quattrocento": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.170.0"
+  },
+  "private": true,
+  "type": "module"
+}
