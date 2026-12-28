@@ -11,6 +11,8 @@ Ojulowo is Yoruba for the real thing. It is my jewellery brand, starting with ne
 - **Gifts.** A link that opens as a wrapped box. The message lives inside the link; nothing is stored.
 - **Names.** What a Yoruba name says, and one tap to put it on silver.
 - **The list.** Names for Drop 01, kept in a private store, with an owner page behind a password.
+- **Passports.** Every piece gets a public number and a secret code. The tag proves what it is; only the code can change the owner, and it changes each time.
+- **Print kit.** Lid, tag, code card, thank-you card and care card, made from the same drawing as the site.
 
 The pieces shown are designs. Nothing is on sale yet.
 
