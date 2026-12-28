@@ -1,21 +1,25 @@
-# Ojulowo. The genuine one.
+# Ojulowo
 
-The website of a studio that makes websites and apps, tests them hard, then puts its mark on them. Ojulowo is Yoruba for the real thing.
+Ojulowo is Yoruba for the real thing. It is my jewellery brand, starting with necklaces.
 
-- A bar of 3D silver that keeps every mark you stamp into it
-- Three ways a website loses money, to try with your own hands
-- A form that writes the first email for a client
-- A brand room: type another name and the metal, the marks and the logo files all change
+**Live:** https://ojulowo.vercel.app
 
-## Change the name
+- **The door.** Strike a 3D bar of silver to come in.
+- **The silver.** Scroll, and one molten lump is hammered, polished, stamped and hung on a chain.
+- **Your own mark.** Letters, a symbol, a shape and words for the back, engraved in 3D. One piece, or a pair cut along one wave so the halves fit.
+- **Try it on.** Put the pendant on a photo. The photo is drawn in the browser and never uploaded.
+- **Gifts.** A link that opens as a wrapped box. The message lives inside the link; nothing is stored.
+- **Names.** What a Yoruba name says, and one tap to put it on silver.
+- **The list.** Names for Drop 01, kept in a private store, with an owner page behind a password.
 
-Edit `src/brand.json` and push. The name, its meaning and the email all come from there. The page title and description are in `src/index.html`.
+The pieces shown are designs. Nothing is on sale yet.
 
 ## Run it
 
 ```
 npm install
-npm run build   # makes dist/index.html
+npm test
+npm run build
 ```
 
-Built with JavaScript, three.js and esbuild. If a phone cannot draw in 3D, it gets a flat silver plate and everything else still works.
+The list needs `BLOB_READ_WRITE_TOKEN` (a private Vercel Blob store) and the owner page needs `OWNER_PASSWORD` (10 characters or more).

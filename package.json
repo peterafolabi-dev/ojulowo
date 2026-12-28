@@ -1,9 +1,10 @@
 {
   "name": "ojulowo",
   "version": "1.0.0",
-  "description": "A studio brand that stamps what it has tested",
+  "description": "Ojulowo, a jewellery brand. Make your own mark and see it on silver.",
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.js"
   },
   "keywords": [],
   "author": "",
@@ -11,6 +12,7 @@
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^6.0.0",
     "@fontsource/quattrocento": "^6.0.0",
+    "@vercel/blob": "^3.0.1",
     "esbuild": "^0.28.2",
     "three": "^0.170.0"
   },
