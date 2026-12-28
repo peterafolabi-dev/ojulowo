@@ -1,0 +1,2 @@
+import {seen} from '../lib/shop.js';import * as store from '../lib/store.js';
+export default async function handler(req,res){res.setHeader('Cache-Control','public, max-age=0, s-maxage=20, stale-while-revalidate=60');try{if(req.method!=='GET')return res.status(405).json({error:'Not allowed.'});if(!store.ready())return res.json({items:[],whatsapp:''});const[i,s]=await Promise.all([store.items(),store.settings()]);res.json({items:seen(i),whatsapp:s.whatsapp||''})}catch{res.setHeader('Cache-Control','no-store');res.status(500).json({error:'The shop did not open. Try again.'})}}

@@ -1,0 +1,5 @@
+import {us,uk} from './ring.js';
+const $=s=>document.querySelector(s),SHORT=53.98;let ppm=innerWidth<800?6.1:3.78;try{ppm=+localStorage.ojppm||ppm}catch{}const cs=$('#cs'),rs=$('#rs');cs.value=Math.round(ppm*SHORT);
+function draw(){const w=+cs.value;ppm=w/SHORT;$('#card').style.cssText=`width:${w}px;height:${Math.min(300,w*.6)}px`;const d=rs.value/100;$('#ring').style.cssText=`width:${d*ppm}px;height:${d*ppm}px`;const u=us(d);$('#us').textContent=u<0?'?':u;$('#uk').textContent=uk(d);$('#mm').textContent=d.toFixed(1);$('#cp').textContent='Copy my size'}
+cs.oninput=()=>{draw();try{localStorage.ojppm=ppm}catch{}};rs.oninput=draw;document.addEventListener('click',e=>{const{c,r}=e.target.dataset;if(c){cs.value=+cs.value+ +c;cs.oninput()}if(r){rs.value=+rs.value+r*5;draw()}});
+$('#th').oninput=e=>{const v=parseFloat(e.target.value.replace(',','.'));if(v>=40&&v<=76){rs.value=v/Math.PI*100;draw()}};$('#cp').onclick=async()=>{const t=`My ring size: US ${$('#us').textContent}, UK ${$('#uk').textContent}, ${$('#mm').textContent} mm across`;try{await navigator.clipboard.writeText(t);$('#cp').textContent='Copied'}catch{$('#cp').textContent=t}};draw();

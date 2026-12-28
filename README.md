@@ -13,8 +13,11 @@ Ojulowo is Yoruba for the real thing. It is my jewellery brand, starting with ne
 - **The list.** Names for Drop 01, kept in a private store, with an owner page behind a password.
 - **Passports.** Every piece gets a public number and a secret code. The tag proves what it is; only the code can change the owner, and it changes each time.
 - **Print kit.** Lid, tag, code card, thank-you card and care card, made from the same drawing as the site.
+- **The shop.** The owner adds photos, prices and stock from a phone. Orders go to WhatsApp, so no money passes through the site.
+- **The vault.** A 3D corridor with one light on each piece. The floor is a mirror made by hanging everything twice.
+- **Ring sizer.** A bank card teaches the screen its real size, then a ring gives US and UK sizes.
 
-The pieces shown are designs. Nothing is on sale yet.
+The three pendants shown are designs until real pieces are added.
 
 ## Run it
 
