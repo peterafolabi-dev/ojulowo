@@ -10,14 +10,27 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^6.0.0",
+    "@fontsource-variable/cinzel": "^6.0.0",
     "@fontsource-variable/grandstander": "^6.0.1",
     "@fontsource-variable/hanken-grotesk": "^6.0.1",
     "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@fontsource-variable/josefin-sans": "^6.0.1",
+    "@fontsource-variable/jost": "^6.0.0",
     "@fontsource-variable/karla": "^6.0.0",
+    "@fontsource-variable/mulish": "^6.0.1",
     "@fontsource-variable/overpass": "^6.0.1",
+    "@fontsource-variable/red-hat-display": "^6.0.0",
     "@fontsource-variable/syne": "^6.0.0",
+    "@fontsource-variable/work-sans": "^6.0.1",
+    "@fontsource/alegreya-sans": "^6.0.1",
     "@fontsource/alfa-slab-one": "^6.0.1",
     "@fontsource/andika": "^6.0.1",
+    "@fontsource/barlow": "^6.0.1",
+    "@fontsource/courgette": "^6.0.0",
+    "@fontsource/permanent-marker": "^6.0.0",
+    "@fontsource/saira-stencil-one": "^6.0.1",
+    "@fontsource/tenor-sans": "^6.0.0",
     "@fontsource/young-serif": "^6.0.1"
   }
 }
