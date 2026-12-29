@@ -1,0 +1,23 @@
+{
+  "name": "brands",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/grandstander": "^6.0.1",
+    "@fontsource-variable/hanken-grotesk": "^6.0.1",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@fontsource-variable/karla": "^6.0.0",
+    "@fontsource-variable/overpass": "^6.0.1",
+    "@fontsource-variable/syne": "^6.0.0",
+    "@fontsource/alfa-slab-one": "^6.0.1",
+    "@fontsource/andika": "^6.0.1",
+    "@fontsource/young-serif": "^6.0.1"
+  }
+}
