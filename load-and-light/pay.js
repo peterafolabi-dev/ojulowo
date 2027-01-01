@@ -5,7 +5,7 @@ const read=c=>{try{return JSON.parse(new TextDecoder().decode(un(c.split('.')[0]
 return{read,norm,
  // a code is the business name, the product and an end date, signed with the owner's private key
  async valid(c,name){try{if(!c)return false;const[a,b]=c.split('.'),o=read(c);if(!o||o.p!==PAY.product||norm(o.b)!==norm(name)||Date.parse(o.u+'T23:59:59')<Date.now())return false;const k=await crypto.subtle.importKey('jwk',PAY.pub,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);return await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},k,un(b),new TextEncoder().encode(a))?o:false}catch{return false}},
- html(ok,name){const box=`<label style="margin-top:14px">Your code<input id="code" autocomplete="off"></label><div class="acts"><button class="btn line" id="use">Use this code</button></div>`,p=LL.naira(PAY.price);
+ html(ok,name){const box=`<label style="margin-top:14px">Have a code?<input id="code" autocomplete="off"></label><div class="acts"><button class="btn soft" id="use">Use this code</button></div>`,p=LL.naira(PAY.price);
   if(ok)return `<p>Your plan is on until <b>${new Date(ok.u).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}</b>. Your PDF shows only your own business.</p>`;
   if(!PAY.open)return `<p class="hint">Payment is not open yet, so every feature is free for now. Your PDF has one small line at the bottom with our name. The paid plan, planned at ${p} a month, takes that line off.</p>${box}`;
   const m=encodeURIComponent(`Hello, I have paid ${p} for Load and Light. My business name is ${name||''}.`);
