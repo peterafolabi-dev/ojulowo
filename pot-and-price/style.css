@@ -1,0 +1,4 @@
+@font-face{font-family:Unb;src:url(unbounded.woff2);font-weight:200 900;font-display:swap}
+:root{color-scheme:light dark;--bg:#FFF3EA;--panel:#fff;--tint:#FFE4D1;--ink:#3A0D05;--soft:#85584B;--edge:#F6D5C0;--sh:#3a0d05;--acc:#F2541B;--onacc:#2B0700;--desk:#F2541B;--ondesk:#2B0700;--kb:#FFE08A;--ki:#3A0D05;--kc:#3A0D05}
+@media(prefers-color-scheme:dark){:root{--bg:#1F0803;--panel:#31110A;--tint:#4A1D12;--ink:#FFEDE2;--soft:#DDAF9F;--edge:#552416;--sh:#000;--desk:#D9450F}}
+h1,h2,.brand{font-family:Unb,sans-serif;font-weight:700;letter-spacing:-.05em}.brand{font-size:.98rem}.home h1{font-size:2.15rem;line-height:1.05;max-width:11ch}.card h2,.docs h2,.sh h2{font-size:1.1rem}.card{border-radius:30px}.kinds button{border-radius:30px;padding-left:22px}.btn,.rd,.tools button,.pills button,.stp,.stp button{border-radius:99px}input:not([type=checkbox],[type=file]),textarea{border-radius:18px!important}
