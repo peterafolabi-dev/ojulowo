@@ -1,0 +1,14 @@
+// Mom's shop. Change names, sizes and prices here. p is the price in naira; 0 means "ask for the price".
+export const SHOP={name:'Two Doors',wa:'',town:''};
+// look: [main color, second, third, pattern]
+export const CLOTHES=[
+{id:'gown',n:'Ankara gown',k:'Women',s:['8','10','12','14','16','18','20'],p:0,d:'Fitted at the waist, free at the bottom.',c:[['Sunrise','#E4352B','#FFC22E','#15366B','sun'],['Leaf','#0F7B4D','#FFD65A','#7A1E48','leaf'],['River','#15468F','#FF8A3D','#F5F0E0','ring']]},
+{id:'lace',n:'Lace blouse and wrapper',k:'Women',s:['10','12','14','16','18','20','22'],p:0,d:'For church, weddings and big Sundays.',c:[['Wine','#9B1F4D','#F6C2D2','#F0C05A','lace'],['Sky','#4E9FD1','#E4F4FC','#F3E3B3','lace'],['Gold','#D69A1E','#FFF1C4','#6D3B12','lace']]},
+{id:'bubu',n:'Free bubu',k:'Women',s:['One size'],p:0,d:'Light and wide. Good for hot days at home.',c:[['Indigo','#1F2F7A','#DCE4FF','#5B77E0','ring'],['Coral','#F2604D','#FFE2C9','#9B1F4D','wave'],['Mint','#2BA58B','#E7FFF6','#FFC22E','leaf']]},
+{id:'native',n:'Men\u2019s native',k:'Men',s:['M','L','XL','XXL','3XL'],p:0,d:'Long top and trousers, with thread work at the neck.',c:[['Cream','#F1E6CD','#B8862F','#FFF','plain'],['Ash','#8D949C','#E9EDF0','#FFF','plain'],['Night','#1D2433','#D9B25A','#FFF','plain']]},
+{id:'tee',n:'Everyday T-shirt',k:'Everyone',s:['S','M','L','XL','XXL'],p:0,d:'Plain cotton. Wash it again and again.',c:[['Marigold','#FFB81C','#E09A00','#FFF','plain'],['White','#FBFBF8','#DADAD2','#FFF','plain'],['Red','#DB2F2A','#A81C18','#FFF','plain']]},
+{id:'jean',n:'Jeans',k:'Everyone',s:['28','30','32','34','36','38','40'],p:0,d:'Strong denim that does not fade fast.',c:[['Blue','#2F5E97','#1F426E','#F2B14A','plain'],['Black','#26272B','#101114','#B9BCC4','plain'],['Light','#7FA9CF','#5983AB','#F2B14A','plain']]},
+{id:'kid',n:'Children\u2019s dress',k:'Children',s:['2 years','4 years','6 years','8 years','10 years'],p:0,d:'Soft inside, with room to run.',c:[['Berry','#E0457B','#FFE0EA','#FFC22E','dot'],['Lemon','#FFD23E','#FFF8DA','#2BA58B','dot'],['Blue','#3C86D8','#E3F0FF','#F2604D','dot']]},
+{id:'abaya',n:'Abaya and scarf',k:'Women',s:['52','54','56','58','60'],p:0,d:'Long and light, with a scarf to match.',c:[['Black','#1C1B22','#C9A14A','#3B3946','plain'],['Plum','#5A2148','#F0C2DB','#7D3A66','plain'],['Sand','#C5A57B','#FFF4DF','#A98759','plain']]}];
+// drinks carry no brand name, the shop adds its own
+export const DRINKS=[['water','Bottled water','#CDEBFA','#2F8FD0','water'],['cola','Cola','#3A130C','#D9242B','glass'],['orange','Orange soda','#FF8A1F','#1F5FA8','glass'],['lemon','Lemon soda','#CFEA7A','#0E8A4D','glass'],['malt','Malt','#3B1D10','#F0C05A','malt'],['zobo','Zobo','#8E0F3C','#F7C6D6','jar'],['juice','Fruit juice','#FFB01F','#E4352B','box'],['yog','Yogurt drink','#FBE3EA','#E0457B','jar']].map(([id,n,a,b,k])=>({id,n,a,b,k,p:0}));
