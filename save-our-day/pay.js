@@ -1,5 +1,5 @@
 // To open payment, set open to true and fill bank and whatsapp.
-const PAY={product:'save-our-day',name:'Save Our Day',open:false,price:3000,bank:'',whatsapp:''};
+const PAY={product:'cloth-and-ring',name:'Cloth and Ring',open:false,price:3000,bank:'',whatsapp:''};
 const PAYPUB={"kty":"EC","crv":"P-256","x":"fb7CYzY1MyT0RjEKX0wdpFDasOkoOW_lUHFya2Yypj0","y":"TCbHkC3YlH9owStei9H8scozqCHH6EkJK5DBh1CAPFQ"};
 
 

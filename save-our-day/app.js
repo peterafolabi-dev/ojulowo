@@ -1,7 +1,7 @@
-// Save Our Day: an invitation that opens from a link, with a card to print.
-const V='https://save-our-day.vercel.app/i.html#';let url=V;const COLORS=CLOTH.map(c=>c[0]),nice=d=>d?new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'';
+// Cloth and Ring: an invitation that opens from a link, with a card to print.
+const V='https://cloth-and-ring.vercel.app/i.html#';let url=V;const COLORS=CLOTH.map(c=>c[0]),nice=d=>d?new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'';
 const packed=q=>({v:1,a:q.a||'',b:q.b||'',f:[q.fa||'',q.fb||''],m:q.msg||'',c:COLORS.indexOf(D.biz.col),e:(q.ev||[]).filter(e=>e.n).map(e=>[e.n,e.d||'',e.t||'',e.p||'']),w:q.wear||'',p:q.ph||'',h:q.ph2n||'',r:q.by||'',g:q.gift||''});
-const APP={key:'sod.v1',name:'Save Our Day',ask:'Who is getting married?',saved:'Your invitations',me:'About me',meIcon:'user',who:'bn',whoMiss:'Add your name first, in About me',nonum:true,cols:COLORS,looks:{woven:'Woven border',plain:'Simple'},
+const APP={key:'sod.v1',name:'Cloth and Ring',ask:'Who is getting married?',saved:'Your invitations',me:'About me',meIcon:'user',who:'bn',whoMiss:'Add your name first, in About me',nonum:true,cols:COLORS,looks:{woven:'Woven border',plain:'Simple'},
  biz:[['bn','Your name','text','f'],['bp','Your phone','tel','f']],
  kinds:{inv:{t:'Invitation',s:'A page to share and a card to print',icon:'heart',base:{ev:[{n:'Traditional wedding'},{n:'Church wedding'},{n:'Reception'}]},init:(q,B)=>{q.ph=B.bp||''},tools:[['see','external-link','Open page'],['link','link','Copy link']],form:[
   {t:'The couple',f:[['a','Bride','text'],['b','Groom','text'],['fa',"Bride's family",'text','',{p:'The Bello family'}],['fb',"Groom's family",'text','',{p:'The Okafor family'}],['msg','Your message','area','f',{p:'We would love to see you there.'}]]},
@@ -17,4 +17,4 @@ const APP={key:'sod.v1',name:'Save Our Day',ask:'Who is getting married?',saved:
   let s=30;const n1=q.a||'Bride',n2=q.b||'Groom';while(Math.max(p.width(n1,s,1),p.width(n2,s,1))>W-26)s--;p.text(n1,cx,y+6,{s,b:1,c:C[0],a:'center'});y+=s*.3528+5;p.text('and',cx,y+4,{s:12,c:'#6B5560',a:'center'});y+=s*.3528+6;p.text(n2,cx,y+1,{s,b:1,c:C[0],a:'center'});y+=9;if(q.msg)mid(q.msg.replace(/\n/g,' '),9.5);y+=3;
   const ev=(q.ev||[]).filter(e=>e.n).slice(0,4),lim=wv?H-17:H-10;for(const e of ev){if(y>lim-34)break;p.line(cx-9,y-1,cx+9,y-1,C[1],.7);y+=5;mid(e.n,12,{b:1,c:C[0]});mid([nice(e.d),e.t].filter(Boolean).join(', ')||'Date and time',9.5,{b:1});if(e.p)mid(e.p,9.5);y+=2.4}
   if(y<lim-34){const z=32;try{Link.qr(p,url,16,lim-z-3,z)}catch{}let k=lim-z+2;const r=(t,o)=>{p.wrap(t,W-71,8.8,o?.b).slice(0,2).forEach(l=>{p.text(l,53,k,{s:8.8,...o});k+=4.1})};r('Scan to reply and see the map',{b:1,c:C[0]});if(q.wear)r('Colors: '+q.wear);if(q.ph)r(`${q.ph2n?q.ph2n+', ':''}${q.ph}`);if(q.by)r('Please reply before '+day(q.by))}
-  if(!plan)p.text('Made with Save Our Day',cx,wv?H-14.5:H-5.2,{s:5.5,c:'#9C8891',a:'center'});return p}};
+  if(!plan)p.text('Made with Cloth and Ring',cx,wv?H-14.5:H-5.2,{s:5.5,c:'#9C8891',a:'center'});return p}};
