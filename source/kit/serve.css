@@ -1,0 +1,1 @@
+.ol{list-style:none;padding:0;margin:0}.ol li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1.5px solid var(--edge)}.ol li:first-child{border:0}.ol b{text-align:right;font-weight:650}.ol .tt{font-size:1.25rem}.shut{background:var(--tint);border-radius:12px;padding:16px;margin:16px 0 12px}.shut p{margin-top:4px}.hint{color:var(--soft)}
