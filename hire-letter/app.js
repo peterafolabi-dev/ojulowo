@@ -1,4 +1,5 @@
 // Hire Letter: an application letter and a CV from the same facts.
+globalThis.PAPER_D=15;
 const L1=t=>String(t||'').split('\n').map(x=>x.trim()).filter(Boolean),low=s=>s?s[0].toLowerCase()+s.slice(1):'',dot=s=>s?s.trim().replace(/[.\s]+$/,'')+'.':'';
 function write(q,B){const a=[];const an=w=>/^[aeiou]/i.test(w)?'an':'a';
  a.push(`Dear ${q.to||'Hiring Manager'},`);

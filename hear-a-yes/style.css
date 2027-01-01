@@ -1,4 +1,4 @@
 @font-face{font-family:Fraunces;src:url(fraunces.woff2);font-weight:100 900;font-display:swap}
-:root{color-scheme:light dark;--bg:#F1F6F2;--panel:#fff;--tint:#E3EDE6;--ink:#0B2A22;--soft:#4F6B62;--edge:#D2E0D6;--sh:#0b2a22;--acc:#0B5B45;--onacc:#fff;--desk:#073D30;--ondesk:#E9FBEF;--kb:#B9F3CB;--ki:#06281F;--kc:#06281F}
+:root{--rr:20px;color-scheme:light dark;--bg:#F1F6F2;--panel:#fff;--tint:#E3EDE6;--ink:#0B2A22;--soft:#4F6B62;--edge:#D2E0D6;--sh:#0b2a22;--acc:#0B5B45;--onacc:#fff;--desk:#073D30;--ondesk:#E9FBEF;--kb:#B9F3CB;--ki:#06281F;--kc:#06281F}
 @media(prefers-color-scheme:dark){:root{--bg:#081A15;--panel:#0F2821;--tint:#193A30;--ink:#E9FBEF;--soft:#9DBDB0;--edge:#21463B;--sh:#000;--acc:#B9F3CB;--onacc:#06281F;--desk:#0C3329}}
-h1,h2,.brand{font-family:Fraunces,serif;font-weight:600;letter-spacing:-.025em}.card,.kinds button{border-radius:6px 24px 6px 24px}.btn,.pills button,.stp,.stp button,.rd,.tools button{border-radius:99px}.home h1{max-width:12ch}
+h1,h2,.brand{font-family:Fraunces,serif;font-weight:600;letter-spacing:-.025em}.card,.kinds button{border-radius:6px 24px 6px 24px}.btn,.pills button,.stp,.stp button,.rd{border-radius:99px}.home h1{max-width:12ch}

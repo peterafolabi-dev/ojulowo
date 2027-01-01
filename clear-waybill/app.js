@@ -1,4 +1,5 @@
 // Clear Waybill: a waybill when goods leave, and proof when they arrive.
+globalThis.PAPER_D=15;
 const code=q=>'WB-'+String(q.no).padStart(4,'0'),when=t=>t?new Date(t).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):'';
 const worth=q=>(q.items||[]).reduce((a,i)=>a+num(i.q??1)*num(i.p),0);
 async function deliver(q){const d=UI.sheet('The goods have arrived',`<label>Who received them?<input id="rn" value="${esc(q.rname||q.cn||'')}"></label><label style="margin-top:14px">Anything missing or damaged?<input id="rx" value="${esc(q.rnote||'')}" placeholder="Nothing"></label><label class="btn soft wide" style="margin-top:14px">${ic('camera')}<span id="pt">${q.rpic?'Change the picture':'Take a picture of the goods'}</span><input type="file" accept="image/*" capture="environment" id="rp" hidden></label><button class="btn wide" id="nx" style="margin-top:12px">Receiver signs now</button>`);let pic=q.rpic,r=q.rpicR;

@@ -1,4 +1,5 @@
 // Ten Hands: records for savings groups. It never holds money.
+globalThis.PAPER_D=15;
 const rid=()=>Math.random().toString(36).slice(2,9),M=q=>(q.m||[]).filter(m=>m.n),STEP={'Every day':1,'Every week':7,'Every two weeks':14},amt=m=>num(m.h)||1;
 const ids=q=>(q.m||[]).forEach(m=>{if(!m.id)m.id=rid()});
 // a member with 2 shares pays twice and collects twice
@@ -24,7 +25,7 @@ const APP={key:'tha.v1',name:'Ten Hands',ask:'How does your group save?',saved:'
   co:{t:'We save and lend',s:'Savings and loans for members',icon:'piggy-bank',base:{m:[],log:[]},tools:[['entry','plus','Write it down'],['remind','bell','Remind']],form:[
    {t:'The group',f:[['title','Name of the group','text','f',{p:'Tunga Traders'}],['rate','Charge on a loan, %','num','',{p:'5'}]]},
    {...mem,cols:[['n','Name','text'],['p','Phone','tel']]},
-   {t:'Everything written down',h:'Press Write it down at the top. You can remove a mistake here.',rows:'log',one:'Entry',when:q=>(q.log||[]).length,add:'',name:r=>`${r.who||'Entry'}${r.date?', '+sd(new Date(r.date+'T12:00')):''}`,cols:[['t','What','pills','f',{o:TY}],['a','Amount, ₦','money'],['date','Date','date']]},
+   {t:'Everything written down',h:'Press Write it down on the finished page. You can remove a mistake here.',rows:'log',one:'Entry',when:q=>(q.log||[]).length,add:'',name:r=>`${r.who||'Entry'}${r.date?', '+sd(new Date(r.date+'T12:00')):''}`,cols:[['t','What','pills','f',{o:TY}],['a','Amount, ₦','money'],['date','Date','date']]},
    {t:'Rules',f:[['rules','What did you agree?','area','f',{p:'A loan is for 3 months. Two members must stand for you.'}]]}]}},
  row:k=>k==='m'?{id:rid(),h:'1'}:null,copied:q=>{delete q.paid;delete q.got;if(q.log)q.log=[]},acts:{rounds,remind,entry},
  line:q=>{if(q.kind==='co'){const c=coop(q);return[q.title,`${M(q).length} members`,naira(c.save)]}const a=ajo(q);return[q.title,`${M(q).length} members, turn ${Math.min(a.now+1,a.o.length||1)} of ${a.o.length||1}`,naira(a.pot)]},

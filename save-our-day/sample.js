@@ -1,0 +1,2 @@
+// A finished example, shown before you make your own. Nobody here is real.
+const SAMPLES=()=>({biz:{bn:'Amaka Example',bp:'0803 000 0000',col:COLORS[0]},inv:{_look:'gold',a:'Amaka Okafor',b:'Tobi Bello',fa:'The Okafor family',fb:'The Bello family',msg:'We would love to see you there.',ev:[{n:'Traditional wedding',d:iso(60),t:'11am',p:'Example Hall, Minna'},{n:'Church wedding',d:iso(61),t:'10am',p:'Example Church, Minna'},{n:'Reception',d:iso(61),t:'2pm',p:'Example Gardens, Minna'}],wear:'Wine and blush pink',ph:'0803 000 0000',ph2n:'Aunty Bola',by:iso(45)}});

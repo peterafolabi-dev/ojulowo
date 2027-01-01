@@ -1,0 +1,2 @@
+// A finished example, shown before you make your own. Nobody here is real.
+const SAMPLES=()=>({biz:{bn:'Green Acre Farm',bp:'0803 000 0000',ba:'Bosso, Minna'},mix:q=>({size:'100',ing:(q.ing||[]).map((i,x)=>({...i,on:'Yes',p:String([420,380,950,720,260,300,1800,150,600,2200,4200,5200,900,700][x%14])}))}),fl:{title:'House 1, layers',for:'Eggs',n:'200',cost:'3500',born:iso(-190),log:Array.from({length:7},(_,i)=>({date:iso(-i),dead:i===3?'1':'0',feed:'23',eggs:String(168+((i*7)%11)),sold:'0',out:i?'0':'42000',in:String(31000+i*900)}))}});

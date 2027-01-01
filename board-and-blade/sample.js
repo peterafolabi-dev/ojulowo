@@ -1,0 +1,2 @@
+// A finished example, shown before you make your own. Nobody here is real.
+const SAMPLES=()=>({biz:{bn:'Example Woodworks',bp:'0803 000 0000',ba:'Keterengwari, Minna',bb:'Example Bank, 0000000000',bw:'60% before we buy the boards. Balance before delivery.'},job:{out:'Quotation for the client',cn:'Mrs Example',cp:'0802 000 0000',ca:'Bosso Estate, Minna',units:[preset('Wardrobe'),preset('TV stand')],pb:'42000',pt:'16000',pe:'350',ph:'900',ps:'3500',pn:'1200',oth:'18000',lab:'120000',tra:'20000',pro:'20',col:'Oak board with white doors',dep:'60',days:'14'}});

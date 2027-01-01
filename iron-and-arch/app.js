@@ -1,4 +1,5 @@
 // Iron and Arch: draw a gate to the customer's size, count the pipes and make the quotation.
+globalThis.PAPER_D=15;
 const rn=n=>naira(Math.round(n)),S6=q=>num(q.len)||6000,pre=t=>({type:t,w:GATE[t].w,h:GATE[t].h,mid:GATE[t].mid||'',top:'Arch',rise:300,low:'Sheet',ring:'None',tip:'Plain',q:1});
 function job(q){const us=(q.g||[]).filter(u=>u.type).map(u=>({u,r:iron(u),n:num(u.q)||1})),all=us.flatMap(x=>x.r.P.map(p=>({...p,c:p.c*x.n,f:p.s==='F'?x.r.F:x.r.B}))),st=(s)=>stock(all.filter(p=>p.s===s),S6(q)),F=st('F'),B=st('B'),A=us.reduce((a,x)=>a+(x.r.sheet?x.r.sheet.w*x.r.sheet.h*x.r.sheet.c*x.n:0),0);
  let sh=0;for(const x of us)if(x.r.sheet){const{w,h,c}=x.r.sheet,f=Math.max(Math.floor(2440/w)*Math.floor(1220/h),Math.floor(1220/w)*Math.floor(2440/h));sh+=f?Math.ceil(c*x.n/f):Math.ceil(c*x.n*w*h/(2440*1220))+1}

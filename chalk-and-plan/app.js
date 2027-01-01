@@ -1,4 +1,5 @@
 // Chalk and Plan: a lesson note and a plan for the whole term.
+globalThis.PAPER_D=15;
 const mins=q=>(q.st||[]).reduce((a,s)=>a+num(s.t),0),ln=t=>String(t||'').split('\n').map(x=>x.trim()).filter(Boolean);
 async function rdy(q){const k=await UI.pick('Ready lessons',READY.map((r,i)=>[i,r.topic,`${r.sub}, ${r.cls}`]));if(k===undefined)return;if((q.topic||q.bd)&&!await UI.ask('This replaces the words in this note. Go on?','Yes, replace them'))return;Object.assign(q,JSON.parse(JSON.stringify(READY[k])));edit();save();say('Now change it to fit your class')}
 function share(q){const T=num(q.time)||40,c=[.12,.22,.28,.22,.16],n=['Start','Step 1','Step 2','Step 3','Close'];let L=(q.st||[]).filter(s=>s.n||s.x||s.y);if(!L.length)L=n.map(n=>({n}));const w=L.length===5?c:L.map(()=>1/L.length);let left=T;L.forEach((s,i)=>{const v=i===L.length-1?left:Math.max(1,Math.round(T*w[i]));s.t=String(v);left-=v});q.st=L;edit();save();say(`${T} minutes shared into ${L.length} parts`)}

@@ -1,0 +1,2 @@
+// A finished example, shown before you make your own. Nobody here is real.
+const SAMPLES=()=>({biz:{bn:'Bola Example',bp:'0803 000 0000'},ev:q=>({title:'Bola turns 60',date0:iso(30),time:'2pm',place:'Example Hall, Minna',note:'Strictly by invitation',ev:q.ev||'sample',g:[['Mr and Mrs Ade','2','1'],['Dr Halima Musa','1','1'],['The Okafor family','4','2'],['Pastor James','2','3'],['Zainab Bello','1','3']].map(([n,c,t],i)=>({id:'s'+i,n,c,t}))})});

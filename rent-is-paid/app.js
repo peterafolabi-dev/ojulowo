@@ -1,4 +1,5 @@
 // Rent Is Paid: who has paid, who owes, and the papers between a landlord and a tenant.
+globalThis.PAPER_D=15;
 const addM=(d,n)=>{const[y,m,k]=d.split('-').map(Number),t=new Date(y,m-1+n,1,12),e=new Date(t.getFullYear(),t.getMonth()+1,0).getDate();t.setDate(Math.min(k,e));return`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`},CY={'Every year':12,'Every 6 months':6,'Every 3 months':3,'Every month':1},now=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
 // each rent period that has started is charged once; payments cover the oldest period first
 function book(q){const c=CY[q.cyc]||12,rent=num(q.rent),t=q.left&&q.left<now()?q.left:now();let n=0;if(q.start&&rent)while(n<1200&&addM(q.start,n*c)<=t)n++;const open=num(q.oldd),due=n*rent+open,paid=(q.pay||[]).reduce((a,p)=>a+num(p.a),0),owe=Math.round((due-paid)*100)/100;const cov=rent?Math.max(0,Math.floor((paid-open+.001)/rent)):0;return{n,due,paid,owe,next:q.start?addM(q.start,n*c):'',till:q.start&&cov?addM(q.start,cov*c):'',c}}

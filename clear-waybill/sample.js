@@ -1,0 +1,2 @@
+// A finished example, shown before you make your own. Nobody here is real.
+const SAMPLES=()=>({biz:{bn:'Halima Fabrics',bp:'0803 000 0000',ba:'Shop 14, Central Market, Minna'},wb:{cn:'Tunde Example',cp:'0802 000 0000',ca:'Ikeja, Lagos',from:'Minna',to:'Lagos',items:[{n:'Ankara, 6 yards',q:12,p:'9500'},{n:'Lace, 5 yards',q:4,p:'28000'},{n:'Head ties',q:20,p:'2500'}],dn:'Sani Example',dp:'0805 000 0000',plate:'ABC 123 XY',park:'Example Motors',fee:'8500',pay:'Receiver pays',note:'Keep dry. Call before you arrive.',eta:iso(2)}});

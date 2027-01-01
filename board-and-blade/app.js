@@ -1,4 +1,5 @@
 // Board and Blade: sizes in, cutting plan and quotation out.
+globalThis.PAPER_D=15;
 const FULL={'Wardrobe':'wardrobe','Kitchen base':'kitchen base cabinet','Kitchen wall':'kitchen wall cabinet','TV stand':'TV stand','Bookshelf':'bookshelf','Chest of drawers':'chest of drawers'},rn=n=>naira(Math.round(n)),thk=q=>num(q.t)||18;
 const preset=t=>{const k=TYPES[t];return{type:t,w:k.w,h:k.h,d:k.d,sec:k.sec,sh:k.sh,dr:k.dr,dw:k.dw,pl:k.pl,q:1}};
 function job(q){const us=(q.units||[]).filter(u=>u.type).map(u=>({u,p:parts(u,thk(q))})),all=us.flatMap(x=>x.p.L),key=(b)=>{const m=new Map;all.filter(p=>p.b===b).forEach(p=>{const k=[p.n,p.l,p.w].join();m.has(k)?m.get(k).c+=p.c:m.set(k,{...p})});return[...m.values()]},SW=num(q.bw)||2440,SH=num(q.bh)||1220,g=q.grain!=='No',A=key('board'),B=key('thin'),na=nest(A,SW,SH,g),nb=nest(B,SW,SH,false),S=k=>us.reduce((a,x)=>a+x.p[k],0),tape=Math.ceil(all.reduce((a,p)=>a+p.e,0)/1000*1.1),hinge=S('hinge'),slide=S('slide'),handle=S('handle');

@@ -1,4 +1,5 @@
 // Booked by Noon: a price list that lets people ask for a time.
+globalThis.PAPER_D=15;
 const V='https://booked-by-noon.vercel.app/b.html#',DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],COLORS=['#15200A','#B0185A','#1D4ED8','#7A2E0E','#0E6B5B','#5B2A8C'];
 const SETS={'Makeup artist':[['Simple makeup',15000,60],['Bridal makeup',80000,180],['Gele tying',5000,30]],'Hair':[['Braids, long',20000,240],['Wash and set',7000,60],['Wig fixing',10000,90]],'Barber':[['Haircut',3000,40],['Haircut and beard',4000,60],['Home service',10000,60]],'Photographer':[['Studio pictures, 5 edited',25000,60],['Birthday shoot',60000,120],['Event, half day',150000,300]],'Baker':[['6-inch cake',18000,0],['8-inch cake, two layers',35000,0],['Cupcakes, box of 12',15000,0]],'Nails':[['Gel polish',8000,60],['Acrylic full set',18000,120],['Pedicure',10000,60]]};
 const dur=m=>{m=num(m);return!m?'':m<60?m+' minutes':m%60?`${Math.floor(m/60)} hr ${m%60} min`:`${m/60} ${m===60?'hour':'hours'}`};let url=V;

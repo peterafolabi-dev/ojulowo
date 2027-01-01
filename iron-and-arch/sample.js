@@ -1,0 +1,2 @@
+// A finished example, shown before you make your own. Nobody here is real.
+const SAMPLES=()=>({biz:{bn:'Example Metal Works',bp:'0803 000 0000',ba:'Maikunkele Road, Minna',bw:'70% before we buy the pipes. Balance before we install.'},job:{cn:'Alhaji Example',cp:'0802 000 0000',ca:'Maitumbi, Minna',g:[{...pre('Double gate'),top:'Arch',rise:'300',low:'Sheet',ring:'Middle',tip:'Spear'}],pf:'14500',pb:'6500',ps:'32000',ph:'2500',pl:'12000',pr:'400',pt:'500',pw:'25000',lab:'95000',tra:'20000',pro:'20',col:'Two coats of black, one coat of primer',dep:'70',days:'10'}});
