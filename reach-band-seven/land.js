@@ -1,0 +1,4 @@
+// Front pages: icons, the shared questions, and the live papers.
+window.$=window.$||(i=>document.getElementById(i));document.querySelectorAll('[data-i]').forEach(e=>e.outerHTML=ic(e.dataset.i));
+document.querySelectorAll('[data-faq]').forEach(e=>{e.insertAdjacentHTML(e.dataset.faq||'beforeend',`<details open><summary>What does it cost?</summary><p>Everything here is free for now. Later, a teacher will mark your writing. We planned that at ${naira(PAY.price)} a piece, and it is not open yet.</p></details><details><summary>Where is my work kept?</summary><p>On your phone only. Your writing and your voice never come to us. If you clear your browser, your marks go.</p></details><details><summary>Does it work with no network?</summary><p>Yes, after you open the tool once with network on.</p></details>`)});
+document.querySelectorAll('summary').forEach(e=>e.insertAdjacentHTML('beforeend',ic('chevron-down')));
