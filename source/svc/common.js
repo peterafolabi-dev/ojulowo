@@ -1,0 +1,4 @@
+// number buttons and choices, shared by the shop brands
+const stepper=(el,f)=>{el.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const i=b.parentNode.querySelector('input');i.value=Math.max(0,num(i.value)+ +b.dataset.s);f(i.dataset.f,num(i.value))});el.addEventListener('change',e=>{if(e.target.dataset.f)f(e.target.dataset.f,Math.max(0,Math.round(num(e.target.value))))})};
+const choose=(el,opts,val,f)=>{const d=v=>el.innerHTML=opts.map(([k,t])=>`<button type="button" data-v="${k}" aria-pressed="${String(k)===String(v)}">${t}</button>`).join('');d(val);el.onclick=e=>{const b=e.target.closest('[data-v]');if(b){d(b.dataset.v);f(b.dataset.v)}}};
+const bill=L=>`<ul class="ol">${L.map(([a,b])=>`<li><span>${esc(a)}</span><b>${typeof b==='number'?naira(b):esc(b)}</b></li>`).join('')}</ul>`,PLAN='The price is our plan, not a final offer.';
